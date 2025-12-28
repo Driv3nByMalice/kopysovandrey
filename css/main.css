@@ -1,0 +1,291 @@
+body {
+	font-family: 'Open Sans', sans-serif;
+	color: #201b2d;
+	font-size: 15px;
+	padding: 0;
+	margin: 0;
+}
+
+div, p, input, button, form, span, a, ul, li {
+	box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	margin: 0;
+	font-family: 'Ubuntu', sans-serif;
+	font-weight: 900;
+}
+
+p {
+	line-height: 1.65em;
+	margin: 0;
+}
+
+a {
+	text-decoration: none;
+	color: rgb(0, 0, 0);
+}
+
+img {
+	max-width: 100%;
+}
+
+button, input {
+	border: none;
+	width: max-content;
+}
+
+.section-title {
+	font-size: 24px;
+}
+
+.content-block {
+	margin: 0 auto;
+	width: 1140px;	
+}
+
+button {
+	cursor: pointer;
+	font-size: 16px;
+	background-color: rgb(255, 217, 80);
+}
+
+.header-section {
+	background: linear-gradient(rgb(94, 195, 245), rgb(61, 145, 209));
+}
+
+.header-block {
+	display: flex;
+}
+
+.header-section h2, 
+.header-info p,
+.copyright-text {
+	color: rgb(255, 255, 255);
+}
+
+.header-info {
+	width: 400px;
+	display: flex;
+	flex-direction: column;
+	padding: 10px;
+	gap: 30px;
+}
+
+.header-img {
+	padding: 30px 10px 100px 300px;
+}
+
+.header-img img {
+	max-height: 380px;
+}
+
+.header-info img {
+	width: 100px;
+}
+
+.header-info-title h2:last-child {
+	font-size: 36px;
+}
+
+.header-info button {
+	padding: 10px 40px;
+}
+
+.cards-block {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 15px;
+}
+
+.cards {
+	display: flex;
+	padding: 10px;
+	gap: 10px;
+}
+
+.cards-title {
+	padding: 30px;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 15px;
+	gap: 15px;
+	
+}
+
+.card p {
+	text-align: center;
+	margin-bottom: 40px;
+}
+
+.ring-section {
+	padding: 100px 0;
+	background-color: rgb(239, 239, 239);
+}
+
+.form-block {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 50px;
+}
+
+.form-block form {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+form input, 
+form button {
+	padding: 10px 20px;
+	border: 1px solid rgb(171, 171, 171);
+} 
+
+form input {
+	width: 350px;	
+}
+
+form button {
+	width: 100%;
+}
+
+.footer-section {
+	padding: 60px 0;
+	background: linear-gradient(rgb(39, 118, 255), rgb(45, 85, 153), rgb(76, 130, 205));
+}
+
+.footer-info {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.footer-info .copyright-text {
+	position: relative;
+}
+
+.footer-info .copyright-text::before {
+	position: absolute;
+	left: -12px;
+	bottom: 6px;
+	
+	content: "";
+	background-image: url(/img/copyright.png);
+	background-size: cover;
+
+	width: 12px;
+	height: 12px;
+}
+
+@keyframes colorChange {
+    0% { color: rgb(255, 255, 255); }
+    50% { color: rgb(255, 217, 80); }
+    100% { color: rgb(255, 255, 255); }
+}
+
+.custom-color-animation {
+    animation: colorChange 3s infinite;
+}
+
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.custom-pulse-animation {
+    animation: pulse 2s infinite;
+}
+
+.custom-rotate-animation {
+    animation: rotate 2s linear infinite;
+}
+
+
+form button {
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: rgb(255, 165, 0);
+}
+
+
+.header-img img {
+    transition: transform 0.3s ease;
+}
+
+.header-img img:hover {
+    transform: scale(1.05);
+}
+
+.order-section {
+    padding: 50px 0;
+    background-color: #f5f5f5;
+}
+
+.order-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.order-title {
+    font-size: 28px;
+    color: #201b2d;
+    text-align: center;
+}
+
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.order-form input,
+.order-form textarea,
+.order-form select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.order-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.order-form input:focus,
+.order-form textarea:focus,
+.order-form select:focus {
+    border-color: #ffd950;
+    outline: none;
+}
+
+.order-button {
+    padding: 12px;
+    background-color: #ffd950;
+    color: #201b2d;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.order-button:hover {
+    background-color: #ffc107;
+}

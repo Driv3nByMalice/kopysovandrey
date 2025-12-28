@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Company</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://animate.style/animate.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <section class="header-section">
+            <div class="header-block content-block">
+                <div class="header-info">
+                    <img src="./img/logo.png" alt="Логотип">
+                    <div class="header-info animate__animated animate__fadeIn">
+                        <h2>C помощью нас </h2>
+                        <h2 class="custom-color-animation">вы сможете создать то, о чем</h2>
+                        <h2>желаете!</h2>
+                    </div>
+                    <p>Наши возможности + опыт позволят Вам достичь огромного успеха. Мы верим в Вас! И знаем это на все
+                        100%. Вас не остановить!</p>
+                    <button><a href="#">Узнать больше...</a></button>
+                </div>
+                <div class="header-img">
+                    <img src="./img/header-img.png" alt="Телефон с приложением">
+                </div>
+            </div>
+        </section>
+    </header>
+    <main>
+        <section class="cards-section">
+            <div class="cards-block content-block">
+                <div class="cards-title">
+                    <h2>Что Вам необходимо?</h2>
+                </div>
+                <div class="cards">
+                    <div class="card animate__animated animate__bounce">
+                        <img src="./img/f3.png" alt="Предметы канцелярии">
+                        <h3>Первый блок</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                    </div>
+                    <div class="card animate__animated animate__bounce">
+                        <img src="./img/f4.png" alt="Возушный шара">
+                        <h3>Второй блок</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                    </div>
+                    <div class="card animate__animated animate__bounce">
+                        <img src="./img/f5.png" alt="Флаг">
+                        <h3>Третий блок</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="ring-section">
+            <div class="form-block content-block">
+                <h2 class="section-title">Форма заказа обратного звонка</h2>
+                <form action="POST">
+                    <input type="text" type="text" placeholder="Имя">
+                    <input type="text" type="email" placeholder="Введите свой E-mail">
+                    <input type="text" type="tel" placeholder="Телефон">
+                    <input type="text" type="text" placeholder="Какая тема Вас интересует?">
+                    <button class="custom-pulse-animation">Отправить вопрос!</button>
+                </form>
+            </div>
+        </section>
+<section class="order-section">
+    <div class="order-block content-block">
+        <h2 class="order-title">Форма заказа продукта или услуги</h2>
+        <form class="order-form">
+            <input type="text" name="firstName" placeholder="Имя" required>
+            <input type="text" name="lastName" placeholder="Фамилия" required>
+            <input type="tel" name="phone" placeholder="Телефон" required>
+            <textarea name="description" placeholder="Описание заказа" required></textarea>
+            <input type="date" name="date" required>
+            <input type="number" name="quantity" placeholder="Количество" min="1" required>
+            <select name="paymentMethod" required>
+                <option value="">Способ оплаты</option>
+                <option value="cash">Наличные</option>
+                <option value="card">Карта</option>
+            </select>
+            <button type="submit" class="order-button">Отправить заказ!</button>
+        </form>
+    </div>
+</section>
+    </main>
+    <footer>
+        <section class="footer-section">
+            <div class="footer-info content-block">
+                <p class="copyright-text">Все на этом сайте защищено</p>
+            </div>
+        </section>
+    </footer>
+    <script>
+    document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function(event) {
+            let isValid = true;
+            this.querySelectorAll('[required]').forEach(input => {
+                if (!input.value.trim()) {
+                    isValid = false;
+                    input.style.border = '1px solid red';
+                } else {
+                    input.style.border = '1px solid #ababab';
+                }
+            });
+            if (!isValid) {
+                event.preventDefault();
+                alert('Пожалуйста, заполните все обязательные поля!');
+            }
+        });
+    });
+</script>
+<script>
+    document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+            const formData = new FormData(this);
+            let result = '';
+            for (let [name, value] of formData) {
+                result += `${name}: ${value}\n`;
+            }
+            alert(`Спасибо за ваш запрос!\n\n${result}`);
+        });
+    });
+</script>
+<script>
+    document.querySelectorAll('input, select, textarea').forEach(input => {
+        input.addEventListener('focus', function() {
+            this.style.borderColor = '#ffd950';
+            this.style.boxShadow = '0 0 5px rgba(255, 217, 80, 0.5)';
+        });
+        input.addEventListener('blur', function() {
+            this.style.borderColor = '#ababab';
+            this.style.boxShadow = 'none';
+        });
+    });
+</script>
+<script>
+    document.querySelectorAll('input').forEach(input => {
+        input.addEventListener('focus', function() {
+            this.style.borderColor = '#ff9800';
+            this.style.boxShadow = '0 0 5px rgba(255, 152, 0, 0.5)';
+        });
+        input.addEventListener('blur', function() {
+            this.style.borderColor = '#ababab';
+            this.style.boxShadow = 'none';
+        });
+    });
+</script>
+<script>
+    document.querySelectorAll('textarea').forEach(textarea => {
+        textarea.addEventListener('focus', function() {
+            this.style.backgroundColor = '#e3f2fd';
+            this.style.borderColor = '#2196f3';
+        });
+        textarea.addEventListener('blur', function() {
+            this.style.backgroundColor = 'transparent';
+            this.style.borderColor = '#ababab';
+        });
+    });
+</script>
+
+</body>
+
+</html>
